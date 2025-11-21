@@ -1,0 +1,450 @@
+[
+  {
+    "id": 101,
+    "name": "Playera Premium",
+    "price": 350,
+    "category": "Hombre",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Playera+1",
+      "https://via.placeholder.com/800x800?text=Playera+1+2",
+      "https://via.placeholder.com/800x800?text=Playera+1+3"
+    ],
+    "variants": [
+      {
+        "sku": "P101-BLK-S",
+        "size": "S",
+        "color": "Negro",
+        "price": 350,
+        "stock": 5
+      },
+      {
+        "sku": "P101-BLK-M",
+        "size": "M",
+        "color": "Negro",
+        "price": 350,
+        "stock": 8
+      },
+      {
+        "sku": "P101-WHT-S",
+        "size": "S",
+        "color": "Blanco",
+        "price": 360,
+        "stock": 2
+      }
+    ],
+    "description": "Playera premium 100% algod\u00f3n.",
+    "tags": [
+      "nuevo",
+      "top"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Sudadera Urban",
+    "price": 580,
+    "category": "Mujer",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Sudadera+1",
+      "https://via.placeholder.com/800x800?text=Sudadera+1+2"
+    ],
+    "variants": [
+      {
+        "sku": "S102-BLK-S",
+        "size": "S",
+        "color": "Negro",
+        "price": 580,
+        "stock": 3
+      },
+      {
+        "sku": "S102-RED-M",
+        "size": "M",
+        "color": "Rojo",
+        "price": 580,
+        "stock": 4
+      }
+    ],
+    "description": "Sudadera con capucha, corte moderno.",
+    "tags": [
+      "bestseller"
+    ]
+  },
+  {
+    "id": 3001,
+    "name": "Pantal\u00f3n Largo Premium",
+    "price": 650,
+    "category": "Hombre",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Pantalon+Largo"
+    ],
+    "variants": [
+      {
+        "sku": "PL3001-BLK-30",
+        "size": "30",
+        "color": "Negro",
+        "price": 650,
+        "stock": 10
+      },
+      {
+        "sku": "PL3001-BLK-32",
+        "size": "32",
+        "color": "Negro",
+        "price": 650,
+        "stock": 8
+      },
+      {
+        "sku": "PL3001-BLK-34",
+        "size": "34",
+        "color": "Negro",
+        "price": 650,
+        "stock": 6
+      }
+    ],
+    "description": "Pantal\u00f3n largo de algod\u00f3n premium."
+  },
+  {
+    "id": 3002,
+    "name": "Pantal\u00f3n Corto Deportivo",
+    "price": 450,
+    "category": "Hombre",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Pantalon+Corto"
+    ],
+    "variants": [
+      {
+        "sku": "PC3002-GRY-S",
+        "size": "S",
+        "color": "Gris",
+        "price": 450,
+        "stock": 12
+      },
+      {
+        "sku": "PC3002-GRY-M",
+        "size": "M",
+        "color": "Gris",
+        "price": 450,
+        "stock": 9
+      },
+      {
+        "sku": "PC3002-GRY-L",
+        "size": "L",
+        "color": "Gris",
+        "price": 450,
+        "stock": 7
+      }
+    ],
+    "description": "Pantal\u00f3n corto deportivo ligero."
+  },
+  {
+    "id": 4001,
+    "name": "Bermudas Casual",
+    "price": 420,
+    "category": "Hombre",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Bermudas"
+    ],
+    "variants": [
+      {
+        "sku": "BR4001-KHK-S",
+        "size": "S",
+        "color": "Kaki",
+        "price": 420,
+        "stock": 12
+      },
+      {
+        "sku": "BR4001-KHK-M",
+        "size": "M",
+        "color": "Kaki",
+        "price": 420,
+        "stock": 10
+      },
+      {
+        "sku": "BR4001-KHK-L",
+        "size": "L",
+        "color": "Kaki",
+        "price": 420,
+        "stock": 8
+      }
+    ],
+    "description": "Bermudas frescas para uso diario."
+  },
+  {
+    "id": 4002,
+    "name": "Gorra Snapback",
+    "price": 250,
+    "category": "Accesorios",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Gorra"
+    ],
+    "variants": [
+      {
+        "sku": "GR4002-BLK-STD",
+        "size": "\u00danica",
+        "color": "Negro",
+        "price": 250,
+        "stock": 20
+      },
+      {
+        "sku": "GR4002-RED-STD",
+        "size": "\u00danica",
+        "color": "Rojo",
+        "price": 250,
+        "stock": 15
+      }
+    ],
+    "description": "Gorra ajustable estilo urbano."
+  },
+  {
+    "id": 4003,
+    "name": "Gorro Tejido",
+    "price": 180,
+    "category": "Accesorios",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Gorro"
+    ],
+    "variants": [
+      {
+        "sku": "GO4003-GRY-STD",
+        "size": "\u00danica",
+        "color": "Gris",
+        "price": 180,
+        "stock": 18
+      },
+      {
+        "sku": "GO4003-BLK-STD",
+        "size": "\u00danica",
+        "color": "Negro",
+        "price": 180,
+        "stock": 20
+      }
+    ],
+    "description": "Gorro tejido suave para clima fr\u00edo."
+  },
+  {
+    "id": 4004,
+    "name": "Cadena Acero Inoxidable",
+    "price": 320,
+    "category": "Accesorios",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Cadena"
+    ],
+    "variants": [
+      {
+        "sku": "CD4004-SLV-50",
+        "size": "50cm",
+        "color": "Plata",
+        "price": 320,
+        "stock": 25
+      },
+      {
+        "sku": "CD4004-SLV-60",
+        "size": "60cm",
+        "color": "Plata",
+        "price": 320,
+        "stock": 20
+      }
+    ],
+    "description": "Cadena resistente de acero inoxidable."
+  },
+  {
+    "id": 4005,
+    "name": "Reloj Deportivo",
+    "price": 750,
+    "category": "Accesorios",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Reloj"
+    ],
+    "variants": [
+      {
+        "sku": "RL4005-BLK-STD",
+        "size": "\u00danica",
+        "color": "Negro",
+        "price": 750,
+        "stock": 10
+      }
+    ],
+    "description": "Reloj digital resistente al agua."
+  },
+  {
+    "id": 4006,
+    "name": "Lentes de Sol UV400",
+    "price": 280,
+    "category": "Accesorios",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Lentes"
+    ],
+    "variants": [
+      {
+        "sku": "LN4006-BLK-STD",
+        "size": "\u00danica",
+        "color": "Negro",
+        "price": 280,
+        "stock": 30
+      },
+      {
+        "sku": "LN4006-BRN-STD",
+        "size": "\u00danica",
+        "color": "Caf\u00e9",
+        "price": 280,
+        "stock": 22
+      }
+    ],
+    "description": "Lentes de sol con protecci\u00f3n UV."
+  },
+  {
+    "id": 4007,
+    "name": "Franela Cl\u00e1sica",
+    "price": 300,
+    "category": "Hombre",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Franela"
+    ],
+    "variants": [
+      {
+        "sku": "FR4007-WHT-S",
+        "size": "S",
+        "color": "Blanco",
+        "price": 300,
+        "stock": 15
+      },
+      {
+        "sku": "FR4007-WHT-M",
+        "size": "M",
+        "color": "Blanco",
+        "price": 300,
+        "stock": 12
+      },
+      {
+        "sku": "FR4007-WHT-L",
+        "size": "L",
+        "color": "Blanco",
+        "price": 300,
+        "stock": 10
+      }
+    ],
+    "description": "Franela suave de algod\u00f3n."
+  },
+  {
+    "id": 3003,
+    "name": "Tenis Urbanos",
+    "price": 900,
+    "category": "Calzado",
+    "images": [
+      "https://via.placeholder.com/800x800?text=Tenis"
+    ],
+    "variants": [
+      {
+        "sku": "TN3003-WHT-30",
+        "size": "30",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-31",
+        "size": "31",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-32",
+        "size": "32",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-33",
+        "size": "33",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-34",
+        "size": "34",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-35",
+        "size": "35",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-36",
+        "size": "36",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-37",
+        "size": "37",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-38",
+        "size": "38",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-39",
+        "size": "39",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-40",
+        "size": "40",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-41",
+        "size": "41",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-42",
+        "size": "42",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-43",
+        "size": "43",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-44",
+        "size": "44",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      },
+      {
+        "sku": "TN3003-WHT-45",
+        "size": "45",
+        "color": "Blanco",
+        "price": 900,
+        "stock": 10
+      }
+    ],
+    "description": "Tenis urbanos disponibles desde la talla 30 hasta la 45."
+  }
+]

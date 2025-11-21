@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Admin Login - ALZARÉ</title>
+<link rel="stylesheet" href="styles.css">
+<style>body{font-family:Arial,Helvetica,sans-serif;padding:20px} .card{max-width:420px;margin:40px auto;padding:20px;border:1px solid #ddd;border-radius:8px}</style>
+</head>
+<body>
+  <div class="card">
+    <h2>Ingreso Administrador</h2>
+    <p>Introduce la contraseña para acceder al panel.</p>
+    <label>Contraseña<input id="pwd" type="password" placeholder="Contraseña"></label>
+    <div style="margin-top:12px">
+      <button id="loginBtn">Ingresar</button>
+    </div>
+    <p style="margin-top:12px"><small>Si olvidas la contraseña, contacta al administrador del sitio.</small></p>
+  </div>
+<script>
+document.getElementById('loginBtn').addEventListener('click', ()=>{
+  const val = document.getElementById('pwd').value.trim();
+  // Password provided by user
+  if(val === 'ALZARE2025'){
+    localStorage.setItem('alzare_admin_auth', '1');
+    // Redirect to admin
+    location.href = 'admin.html';
+  } else {
+    alert('Contraseña incorrecta');
+  }
+});
+// Support Enter key
+document.getElementById('pwd').addEventListener('keydown', (e)=>{ if(e.key==='Enter') document.getElementById('loginBtn').click(); });
+</script>
+</body>
+</html>

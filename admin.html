@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Admin - ALZARÉ</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;padding:20px}
+    .row{display:flex;gap:20px}
+    .col{flex:1}
+    .card{border:1px solid #ddd;padding:12px;border-radius:6px;margin-bottom:12px}
+    label{display:block;margin-top:8px}
+    input,textarea,select{width:100%;padding:8px;margin-top:4px}
+    #productsList .card{display:flex;align-items:center;gap:12px}
+    #productsList img{width:80px;height:80px;object-fit:cover;border-radius:6px}
+    button{padding:8px 12px;margin-top:8px}
+  </style>
+</head>
+<body>
+  <h1>Admin - ALZARÉ <button id="logoutBtn" style="float:right;margin-top:-6px">Cerrar sesión</button></h1>
+  <p>Modo local (sin servidor): los cambios se guardan en <strong>localStorage</strong>. También puedes <em>Exportar</em> y usar los archivos en GitHub/u otro hosting.</p>
+  <div class="row">
+    <div class="col">
+      <div class="card">
+        <h3>Agregar / Editar Producto</h3>
+        <input id="prodId" type="hidden">
+        <label>Nombre<input id="name"></label>
+        <label>Categoría<input id="category"></label>
+        <label>Precio<input id="price" type="number"></label>
+        <label>Descripción<textarea id="description" rows="3"></textarea></label>
+        <label>Imágenes (URLs, separadas por coma)<input id="images"></label>
+        <label>Variants (JSON array)<textarea id="variants" rows="6">[{"sku":"SKU-EX","size":"M","color":"Negro","price":100,"stock":5}]</textarea></label>
+        <button id="saveBtn">Guardar producto</button>
+        <button id="clearBtn">Limpiar</button>
+      </div>
+      <div class="card">
+        <h3>Herramientas</h3>
+        <button id="exportJSON">Exportar products.json (descargar)</button>
+        <button id="importJSON">Importar products.json (subir)</button>
+        <input type="file" id="fileInput" style="display:none">
+        <button id="restoreSample">Restaurar muestra</button>
+      </div>
+      <div class="card">
+        <h3>Opciones de despliegue</h3>
+        <p><strong>GitHub</strong>: sube la carpeta completa al repositorio (incluye frontend). Para guardar cambios automáticos necesitas un backend (Node/PHP) o usar Firebase (recomendado).</p>
+        <p>He incluido ejemplos de <code>server.js</code> (Node) y <code>save_products.php</code> en la carpeta raíz para que puedas desplegar en hosting.</p>
+      </div>
+    </div>
+    <div class="col">
+      <h3>Lista de productos</h3>
+      <div id="productsList"></div>
+    </div>
+  </div>
+
+<script src="admin_panel.js"></script>
+<script>document.getElementById('logoutBtn').addEventListener('click', ()=>{ if(confirm('Cerrar sesión?')) adminLogout(); });</script>
+</body>
+</html>

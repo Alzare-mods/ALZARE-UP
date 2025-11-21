@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALZARÉ — Tienda</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+<header class="header">
+  <div class="brand">ALZARÉ</div><button id="cartBtn" style="margin-left:12px">Carrito (0)</button>
+  <nav class="nav">
+    <button onclick="filterCategory('Todos')">Todos</button>
+    <button onclick="filterCategory('Hombre')">Hombre</button>
+    <button onclick="filterCategory('Mujer')">Mujer</button>
+    <button onclick="filterCategory('Unisex')">Unisex</button>
+    <a href="admin.html" class="admin">Admin</a>
+    <div id="cartBtn" class="cart" onclick="toggleCart()">🛒 <span id="cartCount">0</span></div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Nuevo — Colección ALZARÉ</h1>
+      <p>Moda premium — Negro & Dorado</p>
+    </div>
+  </section>
+
+  <section id="catalog" class="catalog"></section>
+
+  <div id="productModal" class="modal hidden"></div>
+</main>
+
+<aside id="cartPanel" class="cart-panel hidden">
+  <h3>Carrito</h3>
+  <div id="cartItems"></div>
+  <div class="totals">
+    <div>Subtotal: <span id="subtotal">0.00</span> USD</div>
+    <div>Envío: <span id="shipping">0.00</span> USD</div>
+    <div>Descuento: <span id="discount">0.00</span> USD</div>
+    <div class="grand">Total: <span id="grandTotal">0.00</span> USD</div>
+  </div>
+  <div class="cart-actions">
+    <input id="coupon" placeholder="Código de descuento">
+    <button id="applyCoupon">Aplicar</button>
+    <button id="checkoutWhats">Comprar por WhatsApp</button>
+    <button id="checkoutStripe">Pagar con tarjeta</button>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+<script src="cart.js"></script>
+</body>
+</html>
